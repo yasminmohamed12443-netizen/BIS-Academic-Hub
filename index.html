@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BIS Academic Hub</title>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="app-container">
+
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+
+            <div class="sidebar-logo">
+
+                <img src="images/bis-logo.png" alt="BIS Logo">
+
+            </div>
+
+            <div class="brand-info">
+
+                <h2>BIS</h2>
+
+                <p>Academic Portal</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="sidebar-line"></div>
+
+
+        <p class="menu-label">MAIN MENU</p>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="#" class="nav-link active" data-page="home">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Home</span>
+
+            </a>
+
+
+            <a href="#" class="nav-link" data-page="subjects">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>My Subjects</span>
+
+            </a>
+
+
+            <a href="#" class="nav-link" data-page="about">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>About Us</span>
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-bottom-icon">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+            </div>
+
+            <p>BIS Academic Hub</p>
+
+            <span>Your learning space</span>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menuToggle">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+            <div class="topbar-title">
+
+                <span>ACADEMIC PORTAL</span>
+
+                <p>Your learning space</p>
+
+            </div>
+
+
+            <div class="topbar-badge">
+
+                <span class="online-dot"></span>
+
+                BIS
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= HOME PAGE ================= -->
+
+        <section id="homePage" class="page active">
+
+
+            <div class="hero-section">
+
+
+                <div class="hero-logo">
+
+                    <img src="images/bis-logo.png" alt="BIS Logo">
+
+                </div>
+
+
+                <div class="hero-label">
+
+                    WELCOME TO YOUR ACADEMIC SPACE
+
+                </div>
+
+
+                <h1>
+
+                    BIS <span>Academic Hub</span>
+
+                </h1>
+
+
+                <h3>
+
+                    المعهد العالي للحاسب الآلي وإدارة الأعمال بالزرقا
+
+                </h3>
+
+
+                <p class="hero-description">
+
+                    Your Knowledge. Your Future. Your Success.
+
+                </p>
+
+
+                <button class="primary-button" id="exploreBtn">
+
+                    Explore Subjects
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- HOME CARDS -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+
+                        <i class="fa-solid fa-file-pdf"></i>
+
+                    </div>
+
+
+                    <div class="stat-info">
+
+                        <h3>PDF Materials</h3>
+
+                        <p>Your study files in one place.</p>
+
+                    </div>
+
+
+                    <button class="card-arrow" data-go-subjects
+                    aria-label="Explore study materials">
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+
+                    <div class="stat-info">
+
+                        <h3>Academic Subjects</h3>
+
+                        <p>Explore your five academic subjects.</p>
+
+                    </div>
+
+
+                    <button class="card-arrow" data-go-subjects
+                    aria-label="Explore academic subjects">
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- WELCOME SECTION -->
+
+            <div class="welcome-section">
+
+
+                <div class="welcome-icon">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span class="section-tag">
+
+                        YOUR ACADEMIC JOURNEY
+
+                    </span>
+
+
+                    <h2>Everything You Need to Learn</h2>
+
+
+                    <p>
+
+                        Access your lectures, sections, and academic
+                        materials in one organized place.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+
+        <!-- ================= SUBJECTS PAGE ================= -->
+
+        <section id="subjectPage" class="page">
+
+
+            <div class="page-heading">
+
+
+                <div class="heading-icon">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span class="section-tag">YOUR COURSES</span>
+
+                    <h1>My Subjects</h1>
+
+                    <p>
+
+                        Explore your academic subjects and study materials.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- SUBJECT LIST -->
+
+            <div id="subjectListView">
+
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+
+                        type="text"
+
+                        id="searchInput"
+
+                        placeholder="Search for a subject..."
+
+                    >
+
+                </div>
+
+
+
+                <div class="subjects-grid" id="subjectsGrid">
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- SUBJECT DETAILS -->
+
+            <div class="subject-details hidden" id="subjectDetails">
+
+
+                <button class="back-button" id="backBtn">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back to Subjects
+
+                </button>
+
+
+
+                <div class="subject-detail-heading">
+
+
+                    <div class="detail-icon" id="detailIcon"></div>
+
+
+                    <div>
+
+                        <h2 id="detailTitle"></h2>
+
+                        <p id="detailDescription"></p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- SUBJECT TABS -->
+
+                <div class="subject-tabs">
+
+
+                    <button class="tab active" data-tab="lectures">
+
+                        <i class="fa-solid fa-book"></i>
+
+                        Lectures
+
+                    </button>
+
+
+                    <button class="tab" data-tab="sections">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        Sections
+
+                    </button>
+
+
+                    <button class="tab" data-tab="upload">
+
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                        Upload Materials
+
+                    </button>
+
+
+                </div>
+
+
+
+                <!-- RESOURCES -->
+
+                <div class="resources-list" id="resourcesList">
+
+                </div>
+
+
+
+                <!-- UPLOAD AREA -->
+
+                <div class="upload-area hidden" id="uploadArea">
+
+
+                    <div class="upload-header">
+
+                        <div class="upload-icon">
+
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h2>Upload Materials</h2>
+
+                            <p>Add lectures or section files.</p>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <div class="upload-form">
+
+
+                        <label for="fileTitle">Material Title</label>
+
+                        <input
+
+                            type="text"
+
+                            id="fileTitle"
+
+                            placeholder="Enter material title..."
+
+                        >
+
+
+
+                        <label for="fileType">Material Type</label>
+
+                        <select id="fileType">
+
+                            <option value="lectures">Lecture</option>
+
+                            <option value="sections">Section</option>
+
+                        </select>
+
+
+
+                        <label for="fileInput">Choose File</label>
+
+                        <input
+
+                            type="file"
+
+                            id="fileInput"
+
+                            accept=".pdf,.ppt,.pptx,.doc,.docx"
+
+                        >
+
+
+
+                        <button class="primary-button upload-button" id="uploadBtn">
+
+                            <i class="fa-solid fa-upload"></i>
+
+                            Upload Material
+
+                        </button>
+
+
+                        <p class="upload-note">
+
+                            Supported formats: PDF, PowerPoint and Word.
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+
+        <!-- ================= ABOUT PAGE ================= -->
+
+        <section id="aboutPage" class="page">
+
+
+            <div class="page-heading">
+
+
+                <div class="heading-icon">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span class="section-tag">ABOUT OUR PLATFORM</span>
+
+                    <h1>About Us</h1>
+
+                    <p>Learn more about BIS Academic Hub.</p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="about-card">
+
+
+                <div class="about-logo">
+
+                    <img src="images/bis-logo.png" alt="BIS Logo">
+
+                </div>
+
+
+                <h2>BIS Academic Hub</h2>
+
+
+                <p>
+
+                    BIS Academic Hub is an academic platform designed
+                    to help students access their lectures, sections,
+                    and study materials in one organized place.
+
+                </p>
+
+
+                <h3>
+
+                    المعهد العالي للحاسب الآلي وإدارة الأعمال بالزرقا
+
+                </h3>
+
+
+                <div class="about-footer">
+
+                    YOUR KNOWLEDGE. YOUR FUTURE. YOUR SUCCESS.
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="main-footer">
+
+            <p>© 2026 BIS Academic Hub</p>
+
+            <span>Made for smarter learning.</span>
+
+        </footer>
+
+
+    </main>
+
+
+</div>
+
+
+
+<!-- MOBILE OVERLAY -->
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
